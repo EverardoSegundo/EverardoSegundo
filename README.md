@@ -1,93 +1,92 @@
- 
- Everardo Segundo — GitHub Profile
+ <div align="center">
 
-<!-- HEADER: banner ondulado verde e amarelo -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1f6f50,100:8a7b2f&height=230&section=header&text=Everardo%20Segundo&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%E2%80%A2%20LLM%20%E2%80%A2%20Local%20AI&descAlignY=60&descSize=20&animation=fadeIn" alt="Everardo Segundo" />
 
-<div align="center">
-<img
-width="100%"
-src="https://capsule-render.vercel.app/api?type=waving&color=0:286B43,50:50713E,100:817B38&height=220&section=header&text=EverardoSegundo&fontSize=50&fontColor=000000&fontAlignY=43&animation=fadeIn"
-alt="EverardoSegundo"
-/>
-
-<h3>Back-End Developer |  Computer Engineering Student</h3>
-
-<a href="https://github.com/EverardoSegundo">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
- 
-<a href="mailto:segundorei30@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-E74C3C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=3DDC97&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;LLM+Developer;Local+AI+Developer;Computer+Engineering+Student;Your+data+stays+on+your+machine" alt="Typing animation" />
 
 <br/>
 
-🧑‍💻 About Me
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EverardoSegundo)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL@exemplo.com)
 
-I am a Back-End Developer based in São Luís, Brazil. Currently pursuing a degree in Computer Engineering at UEMA.
-
-My focus lies in building scalable solutions for companies. I bridge the gap between academic research and market-ready software, with a strong emphasis on code quality, software architecture, and technical leadership.
-
- 
-💻 Back-End development and software architecture.
- 
-
- 
-
-Backend & Languages
-
-<p>
-<img src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-</p>
-
- 
-
-📊 GitHub Stats
-
- <div align="center">
-
-<a href="https://github.com/EverardoSegundo">
-<img height="180" src="https://github-readme-stats.vercel.app/api? />
-</a>
-<a href="https://github.com/EverardoSegundo">
- 
-</a>
- 
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com/?user=EverardoSegundo&hide_border=true&background=161222&ring=FF4081&fire=FF4081&currStreakNum=FFD43B&sideNums=FF4081&currStreakLabel=FFD43B&sideLabels=FF4081&dates=9BE9F0" alt="GitHub Contribution Streak"/>
-
-<br/><br/>
-
- 
 </div>
 
-🚀 Featured Projects
+---
+
+## 🧑‍💻 About Me
+
+```python
+class Everardo:
+    location  = "São Luís, Brazil 🇧🇷"
+    education = "Computer Engineering @ UEMA"
+    roles     = ["Full-Stack Developer", "LLM Developer", "Local AI Developer"]
+    focus     = ["scalable solutions", "code quality",
+                 "software architecture", "technical leadership"]
+
+    def mission(self) -> str:
+        return "Bridge academic research and market-ready software."
+```
+
+I build **end-to-end products**, from the interface to the API, and bring **LLMs** into them, including models that run **locally**, with more privacy and control over the data.
+
+---
+
+## 🧠 How I Build
+
+```mermaid
+flowchart LR
+    A[🎨 Interface<br/>React] --> B[⚙️ API<br/>FastAPI / Node.js]
+    B --> C[🤖 LLM Layer]
+    C --> D[🖥️ Local AI]
+    B --> E[📦 JSON Data]
+```
+
+---
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<a href="https://github.com/EverardoSegundo?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_MY_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-</a>
+<img src="https://skillicons.dev/icons?i=js,react,html,css,nodejs,py,fastapi,cpp,windows&theme=dark" alt="JavaScript, React, HTML, CSS, Node.js, Python, FastAPI, C++, Windows" />
 
 <br/><br/>
 
- 
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![LLM](https://img.shields.io/badge/LLM-6E40C9?style=for-the-badge&logo=openai&logoColor=white)
+![Local AI](https://img.shields.io/badge/Local_AI-1F6F50?style=for-the-badge&logo=probot&logoColor=white)
+
 </div>
 
-Explore my repositories to discover projects involving software development.
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=EverardoSegundo&style=flat-square&color=238636&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://streak-stats.demolab.com?user=EverardoSegundo&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+[![Explore my repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EverardoSegundo?tab=repositories)
 
 <br/><br/>
 
-Building meaningful solutions through code and research.
+![Profile views](https://komarev.com/ghpvc/?username=EverardoSegundo&label=PROFILE+VIEWS&color=2ea44f&style=for-the-badge)
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7E1D24,50:9B2025,100:52151D&height=100&section=footer" alt="Red wave footer"/>
+*Building meaningful solutions through code and research.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1f6f50,100:8a7b2f&height=120&section=footer" alt="" />
 
 </div>
+
+ 
+ 
+ 
+
+ 
